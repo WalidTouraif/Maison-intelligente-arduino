@@ -1,38 +1,21 @@
-\# Hardware Wiring
+# Câblage matériel
 
-
-
-\## Main Controller
+## Contrôleur principal
 
 Arduino UNO R3
 
+## Composants
 
+- Capteur à ultrasons HC-SR04
+- Servomoteur (SG90)
+- Voyants LED
+- Plaques d’essai
 
-\## Components
+## Connexions électriques
 
+Les détails du câblage et l’affectation des broches seront documentés ici.
 
+## Alimentation
 
-\- HC-SR04 Ultrasonic Sensor
-
-\- Servo Motor (SG90)
-
-\- LED Indicators
-
-\- Breadboards
-
-
-
-\## Electrical Connections
-
-
-
-Wiring details and pin assignments will be documented here.
-
-
-
-\## Power Supply
-
-
-
-The system is powered through the Arduino UNO.
+Le système est alimenté par l’Arduino UNO.
 
